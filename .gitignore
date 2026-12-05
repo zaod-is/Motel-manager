@@ -1,3 +1,10 @@
+# Godot and local build artifacts
+.godot/
+android/build/
+tools/
+z/
+*.pck
+
 # Gradle files
 .gradle/
 build/
